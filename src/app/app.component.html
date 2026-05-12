@@ -1,0 +1,25 @@
+<div class="contenedor">
+
+  <button
+    class="btn-principal"
+    [style.backgroundColor]="botonColor"
+    (click)="onBotonClick()">
+    {{ botonTexto }}
+  </button>
+
+  <div class="seccion-datos">
+    <p class="texto-estado" *ngIf="items.length === 0">
+      No hay datos
+    </p>
+    <app-lista *ngIf="items.length > 0" [items]="items"></app-lista>
+  </div>
+
+  <hr class="divisor" />
+
+  <div class="seccion-estado">
+    <p class="texto-estado" *ngIf="estado === 'pendiente'">Pendiente...</p>
+    <p class="texto-estado" *ngIf="estado === 'cargando'">Cargando...</p>
+    <p class="texto-estado" *ngIf="estado === 'exito'">Listo</p>
+  </div>
+
+</div>

@@ -1,0 +1,18 @@
+.lista-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+    max-width: 600px;
+}
+
+.lista-item {
+    padding: 18px 24px;
+    font-size: 1.15rem;
+    color: #000000;
+    border-bottom: 1px solid #00ff40;
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
